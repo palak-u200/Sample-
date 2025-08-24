@@ -1,0 +1,72 @@
+/* Body content adjust karo */
+body {
+  margin: 0;
+  padding-top: 70px;  /* navbar height ke equal */
+}
+/* Navbar container */
+nav {
+     background: linear-gradient(
+    90deg,
+    #000,
+    #aaa,
+    #000
+  );
+  background-size: 200% 100%;
+  animation: Shine 5s linear infinite;
+  background-color: #111;
+  padding: 15px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  
+
+}
+/* Shining animation */
+@keyframes Shine {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+
+/* Navbar list */
+nav ul {
+  list-style: none;
+  margin: 20px;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+/* Navbar items */
+nav ul li {
+  margin: 0 20px;
+}
+
+/* Links with shining effect */
+nav ul li a {
+  position: relative;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: transparent;  
+  background: linear-gradient(90deg, #fff, #ff9800, #fff);
+  background-size: 200% auto;  /* gradient double size */
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shine 3s linear infinite;
+}
+
+/* Shining animation */
+@keyframes silvershine {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}

@@ -1,0 +1,77 @@
+@import "tailwindcss";
+body, html, #root {
+  height: 100%;
+  margin: 20px;
+}
+div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertical center */
+  align-items: center;     /* horizontal center */
+  height: 100%;
+  text-align: center;
+  background: #5d5959;     /* हल्का बैकग्राउंड */
+  width: 100%;
+  
+}
+
+h1 {
+  font-size: 50px;
+  color: darkblue;
+  text-shadow: 2px 2px 5px gray;
+}
+
+h2 {
+  font-size: 40px;
+  color: darkgreen;
+}
+
+h3 {
+  font-size: 30px;
+  color: purple;
+}
+
+h4 {
+  font-size: 25px;
+  color: brown;
+}
+
+h5 {
+  font-size: 20px;
+  color: black;
+  letter-spacing: 3px;  /* अक्षरों के बीच गैप */
+}
+
+/* Hover effect */
+h1:hover, h2:hover, h3:hover, h4:hover, h5:hover {
+  color: crimson;
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background: linear-gradient(135deg, #ff00bf, #ff5722);
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+button:hover {
+  transform: scale(1.1);
+  background: linear-gradient(135deg, #ff5722, #ff00bf);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Click effect */
+button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+
